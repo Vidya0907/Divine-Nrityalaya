@@ -1,0 +1,87 @@
+.testimonial-section {
+  background-color: white;
+  color: #fff0e6;
+  padding: 6rem 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.testimonial-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: black;
+}
+
+.testimonial-header p {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  color: black;
+}
+
+.testimonial-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.testimonial-cards {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  transition: transform 0.5s ease-in-out;
+}
+
+.testimonial-card {
+  background-color: #F5B400;
+  border: 1px solid #ffffff20;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+  width: 320px;
+  height: 220px;
+  flex-shrink: 0;
+}
+
+.quote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: black;
+  margin-bottom: 1.5rem;
+}
+
+.reviewer p {
+  margin-bottom: 10px;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.reviewer span {
+  font-size: 0.95rem;
+  color: black;
+}
+
+.testimonial-nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-btn {
+  background-color: transparent;
+  border: 2px solid white;
+  color: black;
+  font-size: 2rem;
+  padding: 0rem 0.8rem;
+  margin: 2rem;
+  /* border-radius: 50%; */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  /* background-color: #ffc8dd; */
+  color: #4d003f;
+}

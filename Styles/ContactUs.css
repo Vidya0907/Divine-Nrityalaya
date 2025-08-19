@@ -1,0 +1,72 @@
+.schedule-section {
+  padding: 4rem 2rem;
+  background-color: #fff8f0;
+  text-align: center;
+}
+
+.schedule-section h2 {
+  font-size: 2.5rem;
+  color: #c62828;
+  margin-bottom: 1rem;
+}
+
+.affiliation {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto 3rem;
+}
+
+.schedule-card {
+  background-color: #fff;
+  border: 2px solid #fdd835;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.schedule-card h3 {
+  font-size: 1.4rem;
+  color: #f57f17;
+  margin-bottom: 0.5rem;
+}
+
+.schedule-card .location {
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 0.3rem;
+}
+
+.schedule-card .time {
+  color: #666;
+  font-size: 1rem;
+}
+
+.contact-box {
+  background-color: #fff3e0;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.contact-box h4 {
+  margin: 0;
+  color: #bf360c;
+}
+
+.contact-box p {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  color: #444;
+}

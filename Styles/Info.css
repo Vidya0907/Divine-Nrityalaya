@@ -1,0 +1,52 @@
+.why-us {
+  padding: 60px 20px;
+  background-color: #f9f5f0;
+}
+
+.why-us-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.why-us-image img {
+  width: 500px;
+  height: 500px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.why-us-text h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  color: #8b2c8d;
+}
+
+.why-us-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.why-us-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why-us-text ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 24px;
+}
+
+.why-us-text ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #8b2c8d;
+}

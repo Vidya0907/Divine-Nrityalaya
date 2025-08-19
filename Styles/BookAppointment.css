@@ -1,0 +1,135 @@
+.about-section {
+  padding: 4rem 8rem;
+  background-color: #ede0d4 !important;
+  /* background-color: red !important; */
+  font-family: 'Segoe UI', sans-serif;
+    /* min-height: 100vh; */
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* TOP SECTION FLEX */
+.about-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.about-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-label {
+  color:  black;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.about-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-description {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.about-btn {
+  background-color:  #F5B400;
+  color: black;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.about-btn:hover {
+  background-color: black;
+}
+
+/* GRID SECTION */
+.about-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.about-image-card {
+  grid-row: span 2;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 340px;
+}
+
+.about-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 1rem;
+  width: 100%;
+}
+
+.vh,
+.mh{
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.mission-card,
+.vision-card {
+  padding: 1.2rem;
+  border-radius: 12px;
+  color: #000;
+  font-size: 1rem;
+}
+
+.light-green {
+  background-color: #d89393;
+}
+
+.deep-green {
+  background-color:  #F5B400;
+  color: black;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .about-image-card {
+    grid-row: auto;
+  }
+}
